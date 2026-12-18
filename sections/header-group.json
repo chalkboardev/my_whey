@@ -17,7 +17,7 @@
         "announcement_EdQ89j": {
           "type": "announcement",
           "settings": {
-            "text": "📦 Production Pause: Orders remain open, but processing is paused from 19–23 August. Orders will begin processing again from Monday, 24 August.",
+            "text": "Please allow extra delivery time for orders placed after 24 December 2026 due to the festive season rush. Thank you for your patience and support and have a great festive season.",
             "link": ""
           }
         }
@@ -25,7 +25,6 @@
       "block_order": [
         "announcement_EdQ89j"
       ],
-      "disabled": true,
       "settings": {
         "color_scheme": "scheme-5",
         "show_line_separator": true,
